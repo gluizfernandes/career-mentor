@@ -1,0 +1,94 @@
+REFERENCIA SALARIAL — MERCADO DE DADOS E IA NO BRASIL (2026)
+=============================================================
+Fonte: Glassdoor, salario.com.br, CAGED 2025-2026, Robert Half Guia Salarial 2026
+
+
+== ENGENHEIRO DE DADOS ==
+
+Junior:       R$ 6.000 – R$ 10.000
+Pleno:        R$ 10.000 – R$ 16.000
+Senior:       R$ 16.000 – R$ 26.000
+Media geral:  R$ 14.383 (nacional) | R$ 15.550 a R$ 26.855 (Sao Paulo)
+
+Observacoes:
+- Empresas de tecnologia e fintechs pagam acima da media
+- Stack moderna (LangChain, Spark, dbt, cloud) adiciona 15-30% na faixa
+- Experiencia com dados em producao (nao so BI) e o principal fator de seniorizacao
+
+
+== AI DATA ENGINEER / AI ENGINEER ==
+
+Junior:       R$ 7.000 – R$ 12.000
+Pleno:        R$ 12.000 – R$ 18.000
+Senior:       R$ 18.000 – R$ 35.000+
+Media geral:  R$ 9.792 (AI Engineer, media nacional 2026)
+
+Observacoes:
+- Profissao #1 em crescimento no LinkedIn Brasil 2026
+- Demanda cresceu 306% em relacao ao ano anterior
+- Teto real para senior com LLMs em producao pode ultrapassar R$ 35.000
+- Empresas internacionais (remote-first) pagam em dolar: USD 4.000 – USD 8.000/mes
+
+
+== MACHINE LEARNING ENGINEER ==
+
+Junior:       R$ 8.000 – R$ 13.000
+Pleno:        R$ 13.000 – R$ 20.000
+Senior:       R$ 20.000 – R$ 28.000+
+
+
+== ANALYTICS ENGINEER ==
+
+Junior:       R$ 5.000 – R$ 9.000
+Pleno:        R$ 9.000 – R$ 14.000
+Senior:       R$ 14.000 – R$ 22.000
+
+
+== ANALISTA DE DADOS ==
+
+Junior:       R$ 3.500 – R$ 6.000
+Pleno:        R$ 6.000 – R$ 10.000
+Senior:       R$ 10.000 – R$ 15.000
+
+
+== FATORES QUE AUMENTAM A FAIXA ==
+
++ Stack de IA/LLMs em producao (LangChain, LangGraph, CrewAI): +20-30%
++ Experiencia com cloud (Azure, AWS, GCP certificado): +15-20%
++ MBA ou pos-graduacao de instituicao reconhecida (USP, FGV): +10-15%
++ Portfolio publico com projetos deployados no GitHub: +10-20%
++ Setor: Fintech > Health Tech > Varejo > Industria (em geral)
++ Empresa: startup Series B+ e big tech pagam acima da media do mercado
++ Ingles fluente para vagas internacionais: multiplica por 3-4x
+
+
+== POSICIONAMENTO DO GEORGE FERNANDES ==
+
+Perfil atual:
+- 3 anos de experiencia como Engenheiro de Dados (Health Tech)
+- Stack moderna: LangChain, CrewAI, LlamaIndex, Qdrant, Azure, Docker
+- MBA USP/Esalq em andamento (diferencial real)
+- Experiencia com sistemas multi-agente e RAG em producao
+- Exposicao a dados em setor de alta complexidade (Saude)
+
+Senioridade de mercado: PLENO com caracteristicas de SENIOR em IA
+- Para vagas de Engenheiro de Dados Pleno: faixa justa R$ 10.000 – R$ 14.000
+- Para vagas de AI Data Engineer Pleno: faixa justa R$ 12.000 – R$ 16.000
+- Para vagas de AI Engineer com foco em agentes e LLMs: R$ 14.000 – R$ 18.000
+
+Estrategia de negociacao:
+- Nao aceitar menos de R$ 10.000 para qualquer cargo de engenharia de dados
+- Para vagas com stack de IA, pedir faixa de R$ 13.000 – R$ 16.000
+- Sempre negociar — primeira oferta raramente e a melhor
+- Pesquisar salario no Glassdoor para a empresa especifica antes da entrevista
+- Mencionar MBA USP e projetos com LLMs como justificativa para piso mais alto
+
+
+== MERCADO EM 2026 — CONTEXTO GERAL ==
+
+- AI Engineer e a profissao #1 em crescimento no LinkedIn Brasil
+- Crescimento salarial medio em dados: 11.8% ao ano (mais que o dobro da inflacao)
+- 98% das grandes empresas usam ATS para triagem de curriculos
+- Stack mais demandada: Python, SQL, Spark, dbt, LangChain, LangGraph, CrewAI, RAG, Vector DB
+- Diferencial decisivo: projetos deployados em producao com GitHub publico
+- Empresas internacionais (remoto): USD 4.000 – USD 8.000/mes para pleno/senior
